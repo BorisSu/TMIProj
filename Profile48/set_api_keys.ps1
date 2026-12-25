@@ -1,5 +1,5 @@
 # set_api_keys.ps1 — Configures and verifies API keys in the Windows User Registry
-$keys = @("DEEPSEEK_API_KEY", "XAI_API_KEY", "GEMINI_API_KEY")
+$keys = @("DEEPSEEK_API_KEY", "XAI_API_KEY", "GEMINI_API_KEY", "OPENAI_API_KEY", "ANTHROPIC_API_KEY")
 
 Write-Host "=== Language T Profiling Suite: API Key Setup ===" -ForegroundColor Cyan
 

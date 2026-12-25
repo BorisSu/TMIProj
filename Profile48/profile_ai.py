@@ -208,6 +208,76 @@ class ClaudeSession(BaseChatSession):
     self.messages.append({"role": "assistant", "content": reply})
     return reply
 
+
+class OpenAISession:
+  def __init__(self, api_key: str, model: str, system_prompt: str = ""):
+    self.api_key = api_key
+    self.model = model
+    self.messages = []
+    if system_prompt:
+      self.messages.append({"role": "system", "content": system_prompt})
+
+  def send(self, user_text: str) -> str:
+    self.messages.append({"role": "user", "content": user_text})
+    payload = {
+        "model": self.model,
+        "messages": self.messages,
+        "temperature": 0.2,
+    }
+    req = urllib.request.Request(
+        "https://openai.com",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {self.api_key}",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=180) as resp:
+      data = json.loads(resp.read().decode("utf-8"))
+    reply = data["choices"][0]["message"]["content"]
+    self.messages.append({"role": "assistant", "content": reply})
+    return reply
+
+
+class AnthropicSession:
+  def __init__(self, api_key: str, model: str, system_prompt: str = ""):
+    self.api_key = api_key
+    self.model = model
+    self.system_prompt = system_prompt
+    self.messages = []
+
+  def send(self, user_text: str) -> str:
+    self.messages.append({"role": "user", "content": user_text})
+    payload = {
+        "model": self.model,
+        "max_tokens": 4096,
+        "messages": self.messages,
+        "temperature": 0.2,
+    }
+    if self.system_prompt:
+      payload["system"] = self.system_prompt
+    req = urllib.request.Request(
+        "https://anthropic.com",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "x-api-key": self.api_key,
+            "anthropic-version": "2023-06-01",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=180) as resp:
+      data = json.loads(resp.read().decode("utf-8"))
+    reply = "".join(
+        blk.get("text", "")
+        for blk in data.get("content", [])
+        if blk.get("type") == "text"
+    )
+    self.messages.append({"role": "assistant", "content": reply})
+    return reply
+
+
 def create_fresh_session(
     provider: str,
     system_prompt: str | None = None,
@@ -726,6 +796,19 @@ def main():
           "Single-Invocation AI Psychological Profiling System in Language T"
       )
   )
+  if sys.platform == "win32":
+    import winreg
+
+    for _k in ("DEEPSEEK_API_KEY", "XAI_API_KEY", "GEMINI_API_KEY", "OPENAI_API_KEY", "ANTHROPIC_API_KEY"):
+      if not os.environ.get(_k):
+        try:
+          with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Environment") as _reg:
+            _val, _ = winreg.QueryValueEx(_reg, _k)
+            if _val:
+              os.environ[_k] = _val
+        except OSError:
+          pass
+  
   parser.add_argument(
       "--target",
       nargs="+",
