@@ -1,0 +1,97 @@
+=== PROJECT: tparser_check_gemini_SetC_isolated (profiling_results\tparser_check_gemini_SetC_isolated) ===
+directories: ['profiling_results\\tparser_check_gemini_SetC_isolated']
+files: ['stdlib_psych', 'stdlib_voc', 'gemini_SetC_isolated']
+communicators: []
+
+--- FILE: stdlib_psych.t (container: stdlib_psych) ---
+  ('using', 'stdlib_voc (file)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: stdlib_voc.t (container: stdlib_voc) ---
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: gemini_SetC_isolated.t (container: gemini_SetC_isolated) ---
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'diff_detected(3)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'illegal(1)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'illegal(1)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+

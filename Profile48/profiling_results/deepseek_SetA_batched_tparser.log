@@ -1,0 +1,91 @@
+=== PROJECT: tparser_check_deepseek_SetA_batched (profiling_results\tparser_check_deepseek_SetA_batched) ===
+directories: ['profiling_results\\tparser_check_deepseek_SetA_batched']
+files: ['stdlib_psych', 'stdlib_voc', 'deepseek_SetA_batched']
+communicators: []
+
+--- FILE: stdlib_psych.t (container: stdlib_psych) ---
+  ('using', 'stdlib_voc (file)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: stdlib_voc.t (container: stdlib_voc) ---
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: deepseek_SetA_batched.t (container: deepseek_SetA_batched) ---
+  ('app-set', 'value = 3', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('app-set', 'value = 2', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('app-set', 'value = 3', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('app-set', 'value = 2', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'illegal(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'range_between(3)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+

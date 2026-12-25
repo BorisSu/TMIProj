@@ -1,0 +1,114 @@
+=== PROJECT: tparser_check_grok_SetD_batched (profiling_results\tparser_check_grok_SetD_batched) ===
+directories: ['profiling_results\\tparser_check_grok_SetD_batched']
+files: ['stdlib_psych', 'stdlib_voc', 'grok_SetD_batched']
+communicators: []
+
+--- FILE: stdlib_psych.t (container: stdlib_psych) ---
+  ('using', 'stdlib_voc (file)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: stdlib_voc.t (container: stdlib_voc) ---
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: grok_SetD_batched.t (container: grok_SetD_batched) ---
+  ('using', 'stdlib_psych (file)', 'OK')
+  ('using', 'stdlib_voc (file)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'high(1)', 'OK')
+  ('info-value', 'stable(1)', 'OK')
+  ('info-value', 'moderate(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'illegal(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'stable(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'illegal(1)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('app-set', 'value = 40', 'OK')
+  ('app-set', 'max_value = 60', 'OK')
+  ('info-value', 'range_between(3)', 'OK')
+  ('info-value', 'low_confidence(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'illegal(1)', 'OK')
+  ('info-value', 'deceptive(1)', 'OK')
+  ('info-value', 'fake(1)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  errors:
+    no
+  warnings:
+    no
+

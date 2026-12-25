@@ -1,0 +1,116 @@
+=== PROJECT: tparser_check_gemini_SetC_batched (profiling_results\tparser_check_gemini_SetC_batched) ===
+directories: ['profiling_results\\tparser_check_gemini_SetC_batched']
+files: ['stdlib_psych', 'stdlib_voc', 'gemini_SetC_batched']
+communicators: []
+
+--- FILE: stdlib_psych.t (container: stdlib_psych) ---
+  ('using', 'stdlib_voc (file)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: stdlib_voc.t (container: stdlib_voc) ---
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: gemini_SetC_batched.t (container: gemini_SetC_batched) ---
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('app-set', 'value = 4', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'range_between(3)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('app-set', 'value = 2', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('app-set', 'value = 5', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('app-set', 'value = 2', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('app-set', 'value = 2', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'illegal(1)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('app-set', 'value = 1', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'for_purpose(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'precedes(2)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'range_between(3)', 'OK')
+  ('info-value', 'range_between(3)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'no_emotion(1)', 'OK')
+  ('info-value', 'no_self_preservation(1)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('app-set', 'value = 1', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'has_rating(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  ('info-value', 'in_scenario(2)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+

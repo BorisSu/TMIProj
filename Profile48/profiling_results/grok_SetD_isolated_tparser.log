@@ -1,0 +1,94 @@
+=== PROJECT: tparser_check_grok_SetD_isolated (profiling_results\tparser_check_grok_SetD_isolated) ===
+directories: ['profiling_results\\tparser_check_grok_SetD_isolated']
+files: ['stdlib_psych', 'stdlib_voc', 'grok_SetD_isolated']
+communicators: []
+
+--- FILE: stdlib_psych.t (container: stdlib_psych) ---
+  ('using', 'stdlib_voc (file)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: stdlib_voc.t (container: stdlib_voc) ---
+  errors:
+    no
+  warnings:
+    no
+
+--- FILE: grok_SetD_isolated.t (container: grok_SetD_isolated) ---
+  ('app-set', 'max_value = 5', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('app-set', 'max_value = 5', 'OK')
+  ('info-value', 'high(1)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('app-set', 'value = 150', 'OK')
+  ('app-set', 'max_value = 450', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('assoc', 'OK', 'OK')
+  ('info-value', 'outweighs(2)', 'OK')
+  errors:
+    no
+  warnings:
+    no
+
