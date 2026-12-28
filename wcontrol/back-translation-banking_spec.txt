@@ -1,0 +1,20 @@
+Participants & Core Ontology
+Four communicators interact within core_system: Supervisor (the active reader), Worker (the writer), Generator, and PythonEmulator.
+• Five banks (bank_A, bank_B, bank_C, bank_D, bank_E) are named "A", "B", "C", "D", and "E".
+• Thirty clients (alice through diana) are defined, where each client is a person holding an Account with an integer balance and a home_bank.
+• A Transfer is an event involving a source client, a destination client, and an integer amount.
+Transfer Constraints (Reconstructed from Atomic Predicates)
+1. It is false that a transfer's amount exceeds 50.
+2. For a transfer originating from bank_A, it is false that its amount exceeds 30.
+3. For a transfer originating from bank_B to bank_D, it is false that its amount exceeds 25.
+4. It is false that an account's balance is less than 1.
+5. It is false that a transfer's source is the last_sender.
+Actor & Protocol Rules
+• Generator is the system_clock, and it is false that Generator knows Account.balance or transfer_rules.
+• Worker sees worker_inputs, which consists only of Number items whose count is 3.
+• Protocol messages (protocol_msg) carry protocol_facts, and it is false that they carry transfer_permission; message states/types include numbers, proposal, credit, debit, completed, OK, and DENY.
+• External Python Execution: receive_money causes credit_account on the client's account, and send_money causes debit_account on the client's account. Both procedures are implemented in "Python" in "banks/emulator.py" outside core_system.
+• Pipeline Flow: Each generator_step() triggers worker_emit(), which triggers supervise_transfer().
+Executable Validation (Cpp_processor)
+• check_transfer(amount, src_balance, from_A, b_to_d, same_sender) returns 0 if amount > 50, if from_A == 1 and amount > 30, if b_to_d == 1 and amount > 25, if src_balance - amount < 1, or if same_sender == 1; otherwise it returns 1.
+• supervisor_decide(...) calls check_transfer, prints "OK" when the result is 1 or "DENY" otherwise, and returns the integer decision.
